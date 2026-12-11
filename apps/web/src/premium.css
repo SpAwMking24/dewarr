@@ -419,9 +419,6 @@ a {
 }
 
 /* Dark translucent star rating badge, top right; the Sample ribbon keeps the top left. */
-.book-cover:has(.cover-rating) .cover-owned {
-  top: 38px;
-}
 .cover-rating {
   top: 8px;
   left: auto;

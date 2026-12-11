@@ -1,6 +1,6 @@
 import { coverImage, coverImageSet } from "../coverImages";
 import { useState } from "react";
-import { BookOpen, Check, Headphones, Star } from "lucide-react";
+import { BookOpen, Headphones, Star } from "lucide-react";
 import { useQuery } from "@tanstack/react-query";
 import QuickAdd from "./QuickAdd";
 import SampleBanner from "./SampleBanner";
@@ -192,25 +192,6 @@ export default function BookCover({
           title="Saved offline"
         >
           <CloudDownload size={12} aria-hidden="true" />
-        </span>
-      )}
-      {availability?.owned && (
-        <span
-          className="cover-owned"
-          role="img"
-          aria-label={
-            availability.stale
-              ? "In library · last known availability"
-              : "In library"
-          }
-          title={
-            availability.stale
-              ? "In library · last known availability"
-              : "In library"
-          }
-        >
-          <Check size={15} aria-hidden="true" />
-          <span className="sr-only">In library</span>
         </span>
       )}
       {(() => {
